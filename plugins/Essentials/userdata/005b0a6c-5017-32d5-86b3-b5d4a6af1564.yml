@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.24.201.212
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784797694540
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784797712297
+  login: 1784794924773
+money: '0'
+last-account-name: inamm_6
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 609.7184895898838
+  y: 124.0
+  z: 112.50220241157837
+  yaw: -151.9501953125
+  pitch: 8.10006332397461
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 609.9450245143543
+    y: 123.0
+    z: 106.85424729171024
+    yaw: 136.94979858398438
+    pitch: -18.299938201904297
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -0.771877351766996
+  y: 63.0
+  z: 0.9441452729575767
+  yaw: -88.9500732421875
+  pitch: 71.09996032714844

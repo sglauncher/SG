@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.49.223.31
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1779956361994
+  login: 1779954986756
+money: '0'
+last-account-name: DesTroyer69
+lastlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: 0.5
+  y: 64.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: -7.962183432073838
+  y: 63.0
+  z: -12.833452576538818
+  yaw: 27.890380859375
+  pitch: -17.06285858154297

@@ -1,0 +1,58 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 8312,
+      "minecraft:walk_one_cm": 4092,
+      "minecraft:leave_game": 5,
+      "minecraft:walk_under_water_one_cm": 9551,
+      "minecraft:damage_taken": 145,
+      "minecraft:damage_dealt": 304,
+      "minecraft:play_time": 8312,
+      "minecraft:jump": 51,
+      "minecraft:time_since_death": 8312,
+      "minecraft:drop": 8,
+      "minecraft:sprint_one_cm": 14401,
+      "minecraft:fall_one_cm": 2827,
+      "minecraft:swim_one_cm": 17034,
+      "minecraft:total_world_time": 8312,
+      "minecraft:fly_one_cm": 34368,
+      "minecraft:walk_on_water_one_cm": 5033,
+      "minecraft:crouch_one_cm": 7717,
+      "minecraft:sneak_time": 2439
+    },
+    "minecraft:crafted": {
+      "minecraft:diamond": 9
+    },
+    "minecraft:used": {
+      "minecraft:stone_axe": 8,
+      "minecraft:stone_sword": 4,
+      "minecraft:ominous_trial_key": 3,
+      "minecraft:iron_chestplate": 1,
+      "minecraft:trial_key": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:wind_charge": 57,
+      "minecraft:enchanted_golden_apple": 2,
+      "minecraft:trial_key": 1,
+      "minecraft:enchanted_book": 1,
+      "minecraft:oak_log": 3,
+      "minecraft:oak_boat": 1,
+      "minecraft:mace": 1,
+      "minecraft:diamond": 2,
+      "minecraft:ominous_trial_key": 3,
+      "minecraft:diamond_block": 1,
+      "minecraft:emerald": 7,
+      "minecraft:iron_chestplate": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:mace": 1,
+      "minecraft:iron_chestplate": 1,
+      "minecraft:enchanted_book": 1,
+      "minecraft:enchanted_golden_apple": 2,
+      "minecraft:diamond": 11,
+      "minecraft:wind_charge": 57,
+      "minecraft:emerald": 7
+    }
+  },
+  "DataVersion": 4671
+}

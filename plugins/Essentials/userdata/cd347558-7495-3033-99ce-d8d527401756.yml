@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.90.91.169
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784731027602
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784731057649
+  login: 1784729820232
+money: '0'
+last-account-name: Mangoreo_123
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 575.5461411232858
+  y: 199.0
+  z: 74.86309248375056
+  yaw: -41.7999267578125
+  pitch: 22.499980926513672
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -2527.2904674590404
+  y: 44.0
+  z: 1636.8552536707532
+  yaw: 6.080447673797607
+  pitch: 42.02260971069336
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: -2526.2138015315622
+    y: 44.0
+    z: 1637.806147888138
+    yaw: -66.81951904296875
+    pitch: 25.37258529663086

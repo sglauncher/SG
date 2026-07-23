@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.165.64.78
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784818349055
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784818417535
+  login: 1784816883434
+money: '0'
+last-account-name: AestraNova
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 1119.379048719873
+  y: 70.0
+  z: 749.552596347683
+  yaw: -47.6424560546875
+  pitch: 38.031646728515625
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 1108.6036483526934
+  y: 2.0
+  z: 643.9910735287061
+  yaw: 17.07867431640625
+  pitch: 13.876277923583984
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 1109.4788598691364
+    y: 97.0
+    z: 636.5727631706043
+    yaw: 104.13040161132812
+    pitch: 89.88573455810547

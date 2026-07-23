@@ -1,0 +1,27 @@
+# -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=- #
+#                                                                               #
+#                      PvPToggle | Main Configuration                           #
+#                                Version 1.2                                    #
+#                                                                               #
+# -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=- #
+
+pvp-enabled: true
+
+messages:
+  pvp-enabled:
+    chat: <green>PvP has been enabled.
+    title: <green>PvP Enabled
+  pvp-disabled:
+    chat: <red>PvP has been disabled.
+    title: <red>PvP Disabled
+  status:
+    enabled: '<gray>Current PvP Status: <green>Enabled'
+    disabled: '<gray>Current PvP Status: <red>Disabled'
+  no-permission: <red>You do not have permission to perform this action.
+  reload: <green>PvPToggle configuration has been reloaded.
+  usage: |-
+    <gold>PvPToggle Usage:<yellow>
+    /pvp on
+    /pvp off
+    /pvp status
+    /pvp reload

@@ -1,0 +1,4 @@
+on chat:
+    loop all players:
+        if message contains name of loop-player:
+            play sound "entity.arrow.hit_player" to loop-player

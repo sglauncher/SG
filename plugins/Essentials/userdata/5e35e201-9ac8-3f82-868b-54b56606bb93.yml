@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.219.80.94
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780137296137
+  login: 1780137210178
+money: '0'
+last-account-name: Xevaryx
+lastlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: 0.5
+  y: 64.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: -40.5965471091975
+  y: 62.35243206639057
+  z: -85.27474508151674
+  yaw: 153.00038146972656
+  pitch: -2.099998712539673

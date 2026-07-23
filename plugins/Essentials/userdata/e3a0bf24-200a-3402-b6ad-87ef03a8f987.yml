@@ -1,0 +1,51 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.141.180.158
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784825014645
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784827460384
+  login: 1784827356203
+  kits:
+    starterkit: 1784821574210
+    color: 1784795682469
+money: '0'
+last-account-name: FAR3OON
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 27.037595368880577
+  y: 63.0
+  z: 27.115152458303378
+  yaw: -165.98858642578125
+  pitch: 4.728684425354004
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 26.928474743680365
+  y: 63.0
+  z: 25.639119422863597
+  yaw: -173.30575561523438
+  pitch: 16.394493103027344
+homes:
+  bas:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 7000414.524778283
+    y: 97.0
+    z: 1.0001117297188532E7
+    yaw: 153.240478515625
+    pitch: 55.974769592285156

@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.172.230.215
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784814575931
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784814716800
+  login: 1784814537036
+money: '0'
+last-account-name: Robox888
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -133.77551678989644
+  y: 68.0
+  z: -1074.0353654332623
+  yaw: 10.900047302246094
+  pitch: 17.199966430664062
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -195.30000001192093
+  y: 73.0
+  z: -698.4556736656726
+  yaw: -175.50021362304688
+  pitch: 30.899974822998047

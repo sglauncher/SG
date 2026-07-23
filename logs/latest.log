@@ -1,0 +1,18 @@
+[14:27:13] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.11+10-LTS; Amazon.com Inc. Corretto-21.0.11.10.1) on Linux 6.8.0-1052-azure (amd64)
+[14:27:13] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-127-main@bd74bf6 (2026-03-10T02:55:23Z) for Minecraft 1.21.11
+[14:27:14] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[14:27:15] [ServerMain/INFO]: [PluginInitializerManager] Initialized 16 plugins
+[14:27:15] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (16):
+ - BetterRTP (3.6.13), Essentials (2.22.0-dev+112-5baf239), EssentialsChat (2.22.0-dev+112-5baf239), EssentialsSpawn (2.22.0-dev+112-5baf239), InvSeePlusPlus (0.31.13), LoginSecurity (3.3.0), LuckPerms (5.4.156), PlaceholderAPI (2.11.6), SkinsRestorer (15.12.5), Skript (2.11.1), SuperVanish (3.2.4), TAB (5.2.5), TogglePvp (9.2), ViaBackwards (5.9.1), ViaVersion (5.9.1), floodgate (2.2.5-SNAPSHOT (b132-5a72b6a))
+[14:27:25] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[14:27:25] [ServerMain/ERROR]: Failed to start the minecraft server
+net.minecraft.util.DirectoryLock$LockException: /workspaces/SG/./world/session.lock: already locked (possibly by other Minecraft instance?)
+	at net.minecraft.util.DirectoryLock$LockException.alreadyLocked(DirectoryLock.java:99) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at net.minecraft.util.DirectoryLock.create(DirectoryLock.java:29) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess.<init>(LevelStorageSource.java:431) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at net.minecraft.world.level.storage.LevelStorageSource.validateAndCreateAccess(LevelStorageSource.java:346) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at net.minecraft.server.Main.main(Main.java:181) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at io.papermc.paper.PaperBootstrap.boot(PaperBootstrap.java:21) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at org.bukkit.craftbukkit.Main.main(Main.java:204) ~[paper-1.21.11.jar:1.21.11-127-bd74bf6]
+	at io.papermc.paperclip.Paperclip.lambda$main$0(Paperclip.java:42) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]

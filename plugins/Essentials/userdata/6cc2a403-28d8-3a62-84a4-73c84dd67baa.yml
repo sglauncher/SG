@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.5.165.196
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1780316187104
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780316429747
+  login: 1780316401163
+money: '0'
+last-account-name: bananapeel67
+lastlocation:
+  world: 658a7b5a-c50e-4499-858d-5c44548a5c94
+  world-name: world_the_end
+  x: -7.5
+  y: 62.0
+  z: 6.5
+  yaw: 60.00001907348633
+  pitch: 52.05007553100586
+logoutlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: 1.124160173134754
+  y: 64.0
+  z: 0.5185800010261826
+  yaw: 28.049867630004883
+  pitch: 27.000022888183594

@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.169.156.190
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780157521876
+  login: 1780156749581
+money: '0'
+last-account-name: Loserios
+lastlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: 12.699999988079071
+  y: 63.0
+  z: 18.30000001192093
+  yaw: 63.00014114379883
+  pitch: 54.90003204345703
+logoutlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: -11.77865932620925
+  y: 63.0
+  z: 2.800774916758746
+  yaw: -102.5999755859375
+  pitch: 18.89997673034668
