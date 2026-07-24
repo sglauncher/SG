@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.13.65.86
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780078185369
+  login: 1780078007371
+money: '0'
+last-account-name: vakky_gamer
+lastlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: 176.0
+  y: 70.0
+  z: -32.0
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: 22.257477776064693
+  y: 63.955276932575195
+  z: -13.146772015453948
+  yaw: 25.500280380249023
+  pitch: 17.39995574951172

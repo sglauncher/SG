@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.141.180.158
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784798644450
+  login: 1784798637454
+money: '0'
+last-account-name: CrystalSpire
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 0.5
+  y: 63.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 0.1650672477234333
+  y: 63.0
+  z: 0.0796711182480456
+  yaw: 172.9326171875
+  pitch: 36.96387481689453

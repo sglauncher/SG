@@ -1,0 +1,14 @@
+every 1 tick:
+    loop all players:
+        if x-coordinate of loop-player is between -15 and -5:
+            if y-coordinate of loop-player is between 34 and 37:
+                if z-coordinate of loop-player is between 3 and 16:
+                    if {rtpimmune::%uuid of loop-player%} is not set:
+                        set {rtpimmune::%uuid of loop-player%} to true
+                        execute console command "rtp player %loop-player%"
+
+on damage:
+    if damage cause is fall:
+        if {rtpimmune::%uuid of victim%} is set:
+            cancel event
+            delete {rtpimmune::%uuid of victim%}

@@ -1,0 +1,2 @@
+#!/bin/bash
+java -Xms5G -Xmx10G -jar server.jar nogui

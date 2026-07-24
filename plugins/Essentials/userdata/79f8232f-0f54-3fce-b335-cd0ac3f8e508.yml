@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: true
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.82.178.102
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784639384636
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784639588638
+  login: 1784639587050
+money: '0'
+last-account-name: alt1
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -1.4981280012564704
+  y: 63.5
+  z: -0.3984296375567378
+  yaw: -25.050016403198242
+  pitch: 42.89999008178711
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 16.0
+  y: 62.0
+  z: -32.0
+  yaw: -0.30000004172325134
+  pitch: 2.700000762939453

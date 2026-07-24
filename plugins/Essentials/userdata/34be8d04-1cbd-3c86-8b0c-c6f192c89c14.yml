@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.117.226.23
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780314716555
+  login: 1780313498468
+money: '0'
+last-account-name: HimantaMAMA12
+lastlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: -1596.9950821418968
+  y: -1.0
+  z: -14.740739002363425
+  yaw: -91.65594482421875
+  pitch: 28.80001449584961
+logoutlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: -1594.8138669027906
+  y: -1.0
+  z: -12.953884414459834
+  yaw: -52.201202392578125
+  pitch: 37.800079345703125

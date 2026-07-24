@@ -1,0 +1,52 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: true
+muted: false
+jailed: false
+ip-address: 127.189.8.85
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784819802926
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784820404493
+  login: 1784819792805
+  kits:
+    notch: 1784725968581
+    starterkit: 1784820095393
+money: '0'
+last-account-name: duckieees
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -1.1779815485595029
+  y: 63.0
+  z: -1.5517609313651999
+  yaw: -42.300025939941406
+  pitch: 25.19999885559082
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 1110.4962926956907
+  y: 2.0
+  z: 646.6586854276413
+  yaw: -90.14947509765625
+  pitch: 2.5499792098999023
+nickname: §eDUCK
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 1107.7656833373867
+    y: 97.0
+    z: 637.5079690584686
+    yaw: 178.2000274658203
+    pitch: 66.1501235961914

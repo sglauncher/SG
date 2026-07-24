@@ -1,0 +1,55 @@
+kits:
+  tools:
+    delay: 10
+    items:
+    - stonesword 1
+    - stoneshovel 1
+    - stonepickaxe 1
+    - stoneaxe 1
+  dtools:
+    delay: 600
+    items:
+    - dpickaxe 1 efficiency:1 durability:1 fortune:1 name:&4Gigadrill lore:The_drill_that_&npierces|the_heavens
+    - dshovel 1 digspeed:3 name:Dwarf lore:Diggy|Diggy|Hole
+    - lhelm 1 color:255,255,255 name:Top_Hat lore:Good_day,_Good_day
+    - daxe:780 1
+    - /broadcast {USERNAME} just got some fancy tools!
+  notch:
+    delay: 6000
+    items:
+    - playerhead 1 player:Notch
+  color:
+    delay: 6000
+    items:
+    - writtenbook 1 title:&4Book_&9o_&6Colors author:KHobbits lore:Ingame_color_codes
+      book:Colors
+  firework:
+    delay: 6000
+    items:
+    - fireworkrocket 1 name:Angry_Creeper color:red fade:green type:creeper power:1
+    - fireworkrocket 1 name:Starry_Night color:yellow,orange fade:blue type:star effect:trail,twinkle
+      power:1
+    - fireworkrocket 2 name:Solar_Wind color:yellow,orange fade:red shape:large effect:twinkle
+      color:yellow,orange fade:red shape:ball effect:trail color:red,purple fade:pink
+      shape:star effect:trail power:1
+  starterkit:
+    delay: 10
+    items:
+    - slot:0 diamond_sword 1 fire_aspect:2 knockback:2 looting:3 mending:1 sharpness:5
+      sweeping_edge:3 unbreaking:3 vanishing_curse:1
+    - slot:1 diamond_axe 1 efficiency:5 mending:1 sharpness:5 unbreaking:3 vanishing_curse:1
+    - slot:2 diamond_pickaxe 1 efficiency:5 mending:1 unbreaking:3 vanishing_curse:1
+    - slot:3 diamond_shovel 1 efficiency:5 mending:1 unbreaking:3 vanishing_curse:1
+    - slot:4 bow 1 flame:1 infinity:1 mending:1 power:5 punch:2 unbreaking:3 vanishing_curse:1
+    - slot:5 bread 64
+    - slot:6 coal_ore 16
+    - slot:7 iron_ore 8
+    - slot:8 oak_log 24
+    - slot:36 diamond_boots 1 feather_falling:4 mending:1 protection:4 soul_speed:3
+      thorns:3 unbreaking:3 vanishing_curse:1
+    - slot:37 diamond_leggings 1 mending:1 protection:4 swift_sneak:3 thorns:3 unbreaking:3
+      vanishing_curse:1
+    - slot:38 diamond_chestplate 1 mending:1 protection:4 thorns:3 unbreaking:3 vanishing_curse:1
+    - slot:39 diamond_helmet 1 aqua_affinity:1 mending:1 protection:4 respiration:3
+      thorns:3 unbreaking:3 vanishing_curse:1
+    - slot:40 shield 1 vanishing_curse:1 basecolor:16383998

@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.64.68.35
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1780139763495
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780140773687
+  login: 1780139718748
+money: '0'
+last-account-name: _ThatsFrancis
+lastlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: -19.335719245944468
+  y: 64.16610926093821
+  z: -8.467969323191495
+  yaw: -12.449920654296875
+  pitch: 53.55002975463867
+logoutlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: 342.7644125078983
+  y: 65.17675927506424
+  z: 15.682221285372588
+  yaw: -99.43701171875
+  pitch: 8.06981086730957
+homes:
+  home:
+    world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+    world-name: world
+    x: -1.1111206699999988E7
+    y: 91.0
+    z: -2222164.800938439
+    yaw: -70.79327392578125
+    pitch: 15.149993896484375

@@ -1,0 +1,42 @@
+teleportenabled: true
+teleportauto: true
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.61.198.99
+afk: true
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784827067886
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784823154389
+  login: 1784825362436
+  kits:
+    starterkit: 1784822449910
+    color: 1784732097668
+money: '0'
+last-account-name: SGYT
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 10.952071294551379
+  y: 63.0
+  z: 13.744399880529464
+  yaw: -167.02752685546875
+  pitch: -1.711665391921997
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 0.42266514971717983
+  y: 63.0
+  z: 0.513166789152367
+  yaw: 90.29999542236328
+  pitch: 0.29998594522476196

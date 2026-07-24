@@ -1,0 +1,49 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.248.90.161
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784826240027
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784826961335
+  login: 1784826311011
+money: '0'
+last-account-name: AriWarrior
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -8.575978542234349
+  y: 63.0
+  z: -6.118815606583859
+  yaw: -53.0
+  pitch: 6.0
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 23.475460175432982
+  y: 67.875
+  z: 22.15818823596218
+  yaw: 122.39999389648438
+  pitch: 2.3999972343444824
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 508.49615073877675
+    y: 68.0
+    z: -857.6050500497452
+    yaw: -179.34368896484375
+    pitch: 53.40001678466797
+nickname: RiceWarrior

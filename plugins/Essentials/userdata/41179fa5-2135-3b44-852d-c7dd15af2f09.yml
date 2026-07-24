@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: true
+muted: false
+jailed: false
+ip-address: 127.27.181.203
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784827601495
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784822446996
+  login: 1784822456134
+money: '0'
+last-account-name: fouriousPanda_
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -119.90161454851241
+  y: 62.9375
+  z: -1269.476127199419
+  yaw: 75.81517791748047
+  pitch: 19.295482635498047
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -191.8174988112366
+  y: 71.0
+  z: -1265.0768875548617
+  yaw: 177.60211181640625
+  pitch: -12.528876304626465
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: -141.1471483664779
+    y: 68.0
+    z: -1263.474451689312
+    yaw: 98.66144561767578
+    pitch: 45.86991882324219

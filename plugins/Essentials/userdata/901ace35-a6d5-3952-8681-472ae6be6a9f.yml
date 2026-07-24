@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: true
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.147.196.65
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1780213844576
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780214061519
+  login: 1780213755815
+money: '0'
+last-account-name: GAMERZAD
+lastlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: 750.5685249981098
+  y: 63.0
+  z: 799.8112786367071
+  yaw: 101.09979248046875
+  pitch: 10.800198554992676
+logoutlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: 11.300000011920929
+  y: 63.0
+  z: -8.140756807556475
+  yaw: 130.648193359375
+  pitch: -21.299896240234375
