@@ -1,7 +1,7 @@
 teleportenabled: true
 teleportauto: false
 godmode: false
-flymode: false
+flymode: true
 muted: false
 jailed: false
 ip-address: 127.141.180.158
@@ -12,34 +12,34 @@ powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 1784825014645
+  lastteleport: 1784913257159
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1784827460384
-  login: 1784827356203
+  logout: 1784914137348
+  login: 1784912335387
   kits:
-    starterkit: 1784821574210
+    starterkit: 1784907043496
     color: 1784795682469
 money: '0'
 last-account-name: FAR3OON
 lastlocation:
   world: 39960297-fe49-49a4-8f46-64e181b70eae
   world-name: world
-  x: 27.037595368880577
-  y: 63.0
-  z: 27.115152458303378
-  yaw: -165.98858642578125
-  pitch: 4.728684425354004
+  x: -186.7192794989525
+  y: 73.20000004768372
+  z: -1265.8411537668783
+  yaw: 109.33373260498047
+  pitch: 41.24690246582031
 logoutlocation:
   world: 39960297-fe49-49a4-8f46-64e181b70eae
   world-name: world
-  x: 26.928474743680365
-  y: 63.0
-  z: 25.639119422863597
-  yaw: -173.30575561523438
-  pitch: 16.394493103027344
+  x: -23.75946567809647
+  y: 69.03287735944339
+  z: 72.87178707489265
+  yaw: 38.74810791015625
+  pitch: 28.615764617919922
 homes:
   bas:
     world: 39960297-fe49-49a4-8f46-64e181b70eae

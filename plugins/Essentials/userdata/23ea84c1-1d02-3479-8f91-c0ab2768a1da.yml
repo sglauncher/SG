@@ -1,10 +1,10 @@
 teleportenabled: true
-teleportauto: false
+teleportauto: true
 godmode: false
-flymode: false
+flymode: true
 muted: false
 jailed: false
-ip-address: 127.164.213.194
+ip-address: 127.169.228.137
 afk: false
 socialspy: false
 npc: false
@@ -12,28 +12,37 @@ powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 1784818184550
+  lastteleport: 1784992986142
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1784818335588
-  login: 1784817237431
+  logout: 1784907544399
+  login: 1784990120847
 money: '0'
 last-account-name: minecraft542
 lastlocation:
   world: 39960297-fe49-49a4-8f46-64e181b70eae
   world-name: world
-  x: 1123.5363593277555
-  y: 2.0
-  z: 645.2265268046255
-  yaw: -70.33843994140625
-  pitch: 55.30476760864258
+  x: 435.9315975927441
+  y: 4.0
+  z: 261.9072406133279
+  yaw: 50.10052490234375
+  pitch: 47.85000991821289
 logoutlocation:
-  world: 39960297-fe49-49a4-8f46-64e181b70eae
-  world-name: world
-  x: 1124.8167165974496
-  y: 64.0
-  z: 745.1561485697022
-  yaw: 23.410451889038086
-  pitch: -0.1500629186630249
+  world: 8d56200a-8a28-4c44-9ebf-774e768862a0
+  world-name: world_the_end
+  x: 269.90253064975644
+  y: 70.14471578295289
+  z: -1018.5511628079631
+  yaw: 123.74958038330078
+  pitch: 29.549949645996094
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 462.30000001192093
+    y: 38.0
+    z: 270.431592751672
+    yaw: -159.4493865966797
+    pitch: 41.999961853027344

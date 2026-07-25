@@ -1,10 +1,10 @@
 teleportenabled: true
-teleportauto: true
+teleportauto: false
 godmode: false
 flymode: false
 muted: false
 jailed: false
-ip-address: 127.24.201.212
+ip-address: 127.172.230.215
 afk: false
 socialspy: false
 npc: false
@@ -12,35 +12,44 @@ powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 1784806189102
+  lastteleport: 1784985255748
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1784806194248
-  login: 1784805538847
+  logout: 1784986433381
+  login: 1784986314247
   kits:
     notch: 1780141569051
     tools: 1780141577647
     dtools: 1780141780239
     color: 1780141864861
-    starterkit: 1784805566251
+    starterkit: 1784980793392
 money: '0'
 last-account-name: zoro_mc
 lastlocation:
   world: 39960297-fe49-49a4-8f46-64e181b70eae
   world-name: world
-  x: 7000448.857467542
-  y: 97.0
-  z: 1.0001126849644328E7
-  yaw: 5.73540735244751
-  pitch: 34.20001220703125
+  x: 788.9940666284788
+  y: 81.0
+  z: 2385.7133136053612
+  yaw: -31.5498046875
+  pitch: 22.800039291381836
 logoutlocation:
   world: 39960297-fe49-49a4-8f46-64e181b70eae
   world-name: world
-  x: -0.43150761746983385
-  y: 63.0625
-  z: 5.853562191742245
-  yaw: -22.200029373168945
-  pitch: 8.99998664855957
+  x: -17.964559155406317
+  y: 59.0
+  z: -31.04128707301625
+  yaw: -86.3866958618164
+  pitch: 21.37139892578125
 nickname: ZORVX
+homes:
+  main:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 1102.2597636022801
+    y: 2.0
+    z: 644.714830384631
+    yaw: 64.10001373291016
+    pitch: 16.149965286254883

@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.17.160.191
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784992964743
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784992598288
+  login: 1784992617372
+money: '0'
+last-account-name: RichPickle
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 241.05865005223433
+  y: 71.0
+  z: -79.93142521305579
+  yaw: 81.59979248046875
+  pitch: 22.350034713745117
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 37.828021611688186
+  y: 62.9375
+  z: 5.93226307667754
+  yaw: -98.64996337890625
+  pitch: 23.400007247924805

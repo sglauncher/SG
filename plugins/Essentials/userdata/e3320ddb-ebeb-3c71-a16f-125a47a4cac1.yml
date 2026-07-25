@@ -17,8 +17,8 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1784820165639
-  login: 1784820132371
+  logout: 1784907854898
+  login: 1784907818558
 money: '0'
 last-account-name: realblox
 lastlocation:
@@ -32,8 +32,8 @@ lastlocation:
 logoutlocation:
   world: 39960297-fe49-49a4-8f46-64e181b70eae
   world-name: world
-  x: 0.0
+  x: 28.290495997995276
   y: 63.0
-  z: 0.0
-  yaw: -1.126861572265625
-  pitch: 59.706756591796875
+  z: 18.65920560955248
+  yaw: -0.6329418420791626
+  pitch: 19.620948791503906

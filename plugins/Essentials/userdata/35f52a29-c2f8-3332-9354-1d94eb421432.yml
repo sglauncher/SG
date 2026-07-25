@@ -1,42 +1,59 @@
 teleportenabled: true
-teleportauto: true
+teleportauto: false
 godmode: false
 flymode: false
 muted: false
 jailed: false
-ip-address: 127.61.198.99
-afk: true
+ip-address: 127.54.132.57
+afk: false
 socialspy: false
 npc: false
 powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 1784827067886
+  lastteleport: 1784993202138
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1784823154389
-  login: 1784825362436
+  logout: 1784991951189
+  login: 1784992251993
   kits:
-    starterkit: 1784822449910
+    starterkit: 1784992993223
     color: 1784732097668
 money: '0'
 last-account-name: SGYT
 lastlocation:
   world: 39960297-fe49-49a4-8f46-64e181b70eae
   world-name: world
-  x: 10.952071294551379
-  y: 63.0
-  z: 13.744399880529464
-  yaw: -167.02752685546875
-  pitch: -1.711665391921997
+  x: 412.30000001192093
+  y: -25.0
+  z: 266.69043321379917
+  yaw: 113.84869384765625
+  pitch: -2.7000274658203125
 logoutlocation:
   world: 39960297-fe49-49a4-8f46-64e181b70eae
   world-name: world
-  x: 0.42266514971717983
+  x: 0.0
   y: 63.0
-  z: 0.513166789152367
-  yaw: 90.29999542236328
-  pitch: 0.29998594522476196
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 874.3481000950585
+    y: 84.0625
+    z: 19.55959435384055
+    yaw: -90.59375
+    pitch: 2.5499939918518066
+  village:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 804.0290142318458
+    y: 77.0
+    z: 2393.8926064860375
+    yaw: -1.565185546875
+    pitch: 38.40001678466797

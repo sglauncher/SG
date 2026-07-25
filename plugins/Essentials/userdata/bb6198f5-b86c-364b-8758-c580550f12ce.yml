@@ -4,7 +4,7 @@ godmode: false
 flymode: false
 muted: false
 jailed: false
-ip-address: 127.233.246.150
+ip-address: 127.130.129.1
 afk: false
 socialspy: false
 npc: false
@@ -12,28 +12,28 @@ powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 0
+  lastteleport: 1784911895253
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1784636319014
-  login: 1784636293387
+  logout: 1784913297501
+  login: 1784993165286
 money: '0'
 last-account-name: BANX3D
 lastlocation:
   world: 39960297-fe49-49a4-8f46-64e181b70eae
   world-name: world
-  x: 25.5
-  y: 64.0
-  z: -31.5
-  yaw: 0.0
-  pitch: 0.0
+  x: -80.67472367876883
+  y: 82.52767848415601
+  z: 108.97697304150216
+  yaw: -132.700439453125
+  pitch: 7.095290184020996
 logoutlocation:
   world: 39960297-fe49-49a4-8f46-64e181b70eae
   world-name: world
-  x: 0.5
+  x: 4.261393821898673
   y: 63.0
-  z: 0.5
-  yaw: 92.74040222167969
-  pitch: -15.79725456237793
+  z: -12.291190214801285
+  yaw: 22.111244201660156
+  pitch: 2.9947493076324463
