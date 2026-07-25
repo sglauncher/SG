@@ -1,0 +1,61 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:cobblestone_slab": 1,
+      "minecraft:string": 5,
+      "minecraft:birch_log": 64,
+      "minecraft:wildflowers": 4,
+      "minecraft:spider_eye": 4,
+      "minecraft:jungle_log": 70,
+      "minecraft:cocoa_beans": 9
+    },
+    "minecraft:custom": {
+      "minecraft:damage_blocked_by_shield": 100,
+      "minecraft:talked_to_villager": 1,
+      "minecraft:time_since_rest": 18918,
+      "minecraft:walk_one_cm": 33147,
+      "minecraft:leave_game": 2,
+      "minecraft:mob_kills": 3,
+      "minecraft:damage_taken": 26,
+      "minecraft:damage_dealt": 239,
+      "minecraft:play_time": 18918,
+      "minecraft:jump": 288,
+      "minecraft:time_since_death": 18918,
+      "minecraft:drop": 6,
+      "minecraft:sprint_one_cm": 63342,
+      "minecraft:open_chest": 4,
+      "minecraft:fall_one_cm": 5406,
+      "minecraft:total_world_time": 18918,
+      "minecraft:fly_one_cm": 71370,
+      "minecraft:walk_on_water_one_cm": 115,
+      "minecraft:crouch_one_cm": 1244,
+      "minecraft:sneak_time": 230
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 2,
+      "minecraft:spider": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:jungle_log": 6
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 3,
+      "minecraft:wildflowers": 1,
+      "minecraft:fern": 1,
+      "minecraft:cobblestone_slab": 1,
+      "minecraft:vine": 37,
+      "minecraft:birch_log": 65,
+      "minecraft:birch_leaves": 1,
+      "minecraft:jungle_log": 73
+    },
+    "minecraft:used": {
+      "minecraft:diamond_axe": 181,
+      "minecraft:diamond_pickaxe": 1,
+      "minecraft:shield": 2,
+      "minecraft:cobblestone_slab": 1,
+      "minecraft:bread": 4,
+      "minecraft:diamond_sword": 4
+    }
+  },
+  "DataVersion": 4671
+}

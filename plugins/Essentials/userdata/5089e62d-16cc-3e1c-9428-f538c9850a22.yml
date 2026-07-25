@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.84.165.186
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784982593846
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784982765343
+  login: 1784981171755
+money: '0'
+last-account-name: IIIICRIMAX
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -188.5
+  y: 71.0
+  z: -1268.5
+  yaw: -104.63520812988281
+  pitch: 51.3057861328125
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 57.78797255095498
+  y: 64.0
+  z: 30.247987269515
+  yaw: 170.5499267578125
+  pitch: 29.850017547607422
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: -188.2954697195013
+    y: 71.0
+    z: -1268.7626800845521
+    yaw: -104.63520812988281
+    pitch: 51.3057861328125

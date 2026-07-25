@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.16.117.154
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784894766358
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784894771308
+  login: 1784894457425
+money: '0'
+last-account-name: AylaVanel
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 1341.0353306296304
+  y: 68.0
+  z: -191.80982118200296
+  yaw: -145.0807647705078
+  pitch: 52.322574615478516
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 189.46783077117894
+    y: -48.0
+    z: -579.3000000119209
+    yaw: 179.7257080078125
+    pitch: 88.25090026855469
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 580.5
+  y: 199.0
+  z: 76.5
+  yaw: -142.20755004882812
+  pitch: 1.2287200689315796

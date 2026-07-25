@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.48.40.217
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784911589251
+  login: 1784911548730
+money: '0'
+last-account-name: ninjafire4411
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 0.0
+  y: 63.0
+  z: 0.0
+  yaw: 11.389501571655273
+  pitch: 43.237918853759766
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -32.69999998807907
+  y: 123.0
+  z: 14.56060915310268
+  yaw: -115.39540100097656
+  pitch: 23.42609405517578

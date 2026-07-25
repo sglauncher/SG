@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: true
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.5.56.198
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784642536671
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784729373308
+  login: 1784729027569
+money: '0'
+last-account-name: BANXED
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 15.300000011920929
+  y: 62.0
+  z: 8.573893886835872
+  yaw: -6.794036865234375
+  pitch: 35.16953659057617
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -300.2766646021753
+  y: 63.0
+  z: -157.74620898933242
+  yaw: 89.18157958984375
+  pitch: 19.350299835205078

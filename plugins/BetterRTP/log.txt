@@ -1,0 +1,49 @@
+2026-07-25 11:10:33 [INFO]: Loading Overrides...
+2026-07-25 11:10:33 [INFO]: Loading World Types...
+2026-07-25 11:10:33 [INFO]: - World Type for 'world' set to 'NORMAL'
+2026-07-25 11:10:33 [INFO]: - World Type for 'world_nether' set to 'NETHER'
+2026-07-25 11:10:33 [INFO]: - World Type for 'world_the_end' set to 'NORMAL'
+2026-07-25 11:10:33 [INFO]: Loading Defaults...
+2026-07-25 11:10:33 [INFO]: Loading Custom Worlds...
+2026-07-25 11:10:33 [INFO]: [WARN] - Custom World 'custom_world_1' was not registered because world does NOT exist
+2026-07-25 11:10:33 [INFO]: [WARN] - Custom World 'other_custom_world' was not registered because world does NOT exist
+2026-07-25 11:10:33 [SEVERE]: The particle 'EXPLOSION_NORMAL' created a fatal error when loading particles! Your MC version isn't supported!
+2026-07-25 11:10:38 [INFO]: Database CHUNK_DATA:ChunkData configured and loaded!
+2026-07-25 11:10:38 [INFO]: Database COOLDOWN:world configured and loaded!
+2026-07-25 11:10:38 [INFO]: Database COOLDOWN:world_nether configured and loaded!
+2026-07-25 11:10:38 [INFO]: Database COOLDOWN:world_the_end configured and loaded!
+2026-07-25 11:10:38 [INFO]: Database QUEUE:Queue configured and loaded!
+2026-07-25 11:10:38 [INFO]: Database PLAYERS:Players configured and loaded!
+2026-07-25 11:10:39 [INFO]: Attempting to queue up some more safe locations...
+2026-07-25 11:10:43 [INFO]: Queue position generated: id= default_world, database_ID= 203, location= x: 707, y: 85, z: 838, world: world
+2026-07-25 11:10:44 [INFO]: Queue position generated: id= default_world, database_ID= 204, location= x: 105, y: 64, z: -541, world: world
+2026-07-25 11:10:45 [INFO]: Queue position generated: id= default_world, database_ID= 205, location= x: -795, y: 72, z: -256, world: world
+2026-07-25 11:10:48 [INFO]: Queue position generated: id= default_world, database_ID= 206, location= x: 19, y: 69, z: -128, world: world
+2026-07-25 11:10:51 [INFO]: Queue position generated: id= default_world, database_ID= 207, location= x: 954, y: 68, z: -912, world: world
+2026-07-25 11:11:05 [INFO]: Queue position generated: id= default_world, database_ID= 208, location= x: -622, y: 64, z: -872, world: world
+2026-07-25 11:11:09 [INFO]: Queue position generated: id= default_world, database_ID= 209, location= x: 463, y: 107, z: -294, world: world
+2026-07-25 11:11:11 [INFO]: Queue position generated: id= default_world, database_ID= 210, location= x: 162, y: 64, z: 233, world: world
+2026-07-25 11:11:14 [INFO]: Queue position generated: id= default_world, database_ID= 211, location= x: 940, y: 77, z: 753, world: world
+2026-07-25 11:11:16 [INFO]: Queue position generated: id= default_world, database_ID= 212, location= x: -866, y: 66, z: -249, world: world
+2026-07-25 11:11:20 [INFO]: Queue position generated: id= default_world, database_ID= 213, location= x: 594, y: 63, z: 682, world: world
+2026-07-25 11:11:24 [INFO]: Queue position generated: id= default_world, database_ID= 214, location= x: 439, y: 112, z: -316, world: world
+2026-07-25 11:11:26 [INFO]: Queue position generated: id= default_world, database_ID= 215, location= x: 155, y: 72, z: -587, world: world
+2026-07-25 11:11:29 [INFO]: Queue position generated: id= default_world, database_ID= 216, location= x: 580, y: 64, z: 727, world: world
+2026-07-25 11:11:31 [INFO]: Queue position generated: id= default_world, database_ID= 217, location= x: -581, y: 64, z: -713, world: world
+2026-07-25 11:11:32 [INFO]: Queue position generated: id= default_world, database_ID= 218, location= x: 523, y: 83, z: -288, world: world
+2026-07-25 11:11:35 [INFO]: Max attempts to create a Queue reached for default_world (amount: 16)
+2026-07-25 11:11:35 [INFO]: Queueing paused, max queue limit reached!
+2026-07-25 11:21:12 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=463.5,y=107.0,z=-293.5,pitch=5.6999874,yaw=134.64917}
+2026-07-25 12:03:50 [INFO]: -Removed a queue Location{world=CraftWorld{name=world_nether},x=985.5,y=84.0,z=535.5,pitch=64.80964,yaw=-28.47815}
+2026-07-25 12:05:22 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=-865.5,y=66.0,z=-248.5,pitch=16.888771,yaw=165.1175}
+2026-07-25 12:50:41 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=-794.5,y=72.0,z=-255.5,pitch=25.03239,yaw=12.457733}
+2026-07-25 13:36:53 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=580.5,y=64.0,z=727.5,pitch=22.186789,yaw=-114.829636}
+2026-07-25 13:51:05 [INFO]: -Removed a queue Location{world=CraftWorld{name=world_the_end},x=-695.5,y=60.0,z=-820.5,pitch=70.7096,yaw=23.29309}
+2026-07-25 13:52:13 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=439.5,y=112.0,z=-315.5,pitch=20.152739,yaw=-120.41934}
+2026-07-25 14:26:55 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=105.5,y=64.0,z=-540.5,pitch=15.592636,yaw=-24.509857}
+2026-07-25 14:29:08 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=954.5,y=68.0,z=-911.5,pitch=8.099997,yaw=79.799866}
+2026-07-25 14:39:56 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=19.5,y=69.0,z=-127.5,pitch=16.622332,yaw=-100.95685}
+2026-07-25 14:52:20 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=-621.5,y=64.0,z=-871.5,pitch=22.800024,yaw=-97.20056}
+2026-07-25 15:09:34 [INFO]: -Removed a queue Location{world=CraftWorld{name=world_the_end},x=983.5,y=58.0,z=-960.5,pitch=41.99996,yaw=-159.44939}
+2026-07-25 15:16:50 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=940.5,y=77.0,z=753.5,pitch=27.749966,yaw=-99.90097}
+2026-07-25 15:21:33 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=155.5,y=72.0,z=-586.5,pitch=32.849968,yaw=131.09999}

@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.57.43.216
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784993159265
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784981430551
+  login: 1784985914346
+money: '0'
+last-account-name: zakariabakkali
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -28.677359940192233
+  y: 63.0
+  z: -755.8074250997992
+  yaw: 13.197052955627441
+  pitch: 9.74997615814209
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 29.85508661419625
+  y: 63.0
+  z: 22.11374982700376
+  yaw: 117.3001708984375
+  pitch: 2.9999380111694336

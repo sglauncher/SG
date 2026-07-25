@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.155.1.246
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784993217013
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784993075742
+  login: 1784993170484
+money: '0'
+last-account-name: Ablade
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 24.46590197431997
+  y: 63.5
+  z: 11.953403737888582
+  yaw: -32.41385269165039
+  pitch: 5.5043745040893555
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: 780.6126010845848
+    y: 81.0
+    z: 2380.1309268849213
+    yaw: 117.12006378173828
+    pitch: 32.27444839477539
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -0.15294594965759317
+  y: 63.0
+  z: 0.611164183500349
+  yaw: 92.3587875366211
+  pitch: 33.94542694091797

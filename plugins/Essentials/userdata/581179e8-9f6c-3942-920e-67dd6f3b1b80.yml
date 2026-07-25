@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.215.32.227
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1780213966615
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780214459469
+  login: 1780214078797
+money: '0'
+last-account-name: Aizen_sosuke555
+lastlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: 728.3617990105696
+  y: 72.2386715806947
+  z: 828.9239173997145
+  yaw: 21.385406494140625
+  pitch: 15.832603454589844
+logoutlocation:
+  world: 2f8c2925-db9d-432c-acd1-ca6feeac4a42
+  world-name: world
+  x: -10.02382571948556
+  y: 68.22751339804941
+  z: 0.3745101811636374
+  yaw: 170.26803588867188
+  pitch: -5.232058525085449

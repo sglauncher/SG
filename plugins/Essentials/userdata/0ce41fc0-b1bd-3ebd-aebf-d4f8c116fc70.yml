@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: true
+muted: false
+jailed: false
+ip-address: 127.195.148.104
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784826367657
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784825023439
+  login: 1784825508499
+money: '0'
+last-account-name: itz_fakemee
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -2522.4965392419367
+  y: 42.0
+  z: 1642.970021821902
+  yaw: 84.84732055664062
+  pitch: 14.70189380645752
+homes:
+  home:
+    world: 39960297-fe49-49a4-8f46-64e181b70eae
+    world-name: world
+    x: -2526.763478581174
+    y: 44.0
+    z: 1638.1109896824144
+    yaw: 90.3973388671875
+    pitch: 24.001895904541016
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -3.692200767488624
+  y: 63.0
+  z: 17.903691152985093
+  yaw: 166.50039672851562
+  pitch: -32.400089263916016

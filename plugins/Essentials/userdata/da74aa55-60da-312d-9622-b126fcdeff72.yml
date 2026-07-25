@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.99.111.168
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1784918948075
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784985852787
+  login: 1784985661899
+money: '0'
+last-account-name: redgamer6767
+lastlocation:
+  world: 8d56200a-8a28-4c44-9ebf-774e768862a0
+  world-name: world_the_end
+  x: 30.222082707724024
+  y: 57.0625
+  z: 250.70795997407166
+  yaw: -120.35116577148438
+  pitch: 16.324766159057617
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: 30.072538850213
+  y: 64.0
+  z: -18.084473878068025
+  yaw: 35.04608154296875
+  pitch: 7.042019844055176

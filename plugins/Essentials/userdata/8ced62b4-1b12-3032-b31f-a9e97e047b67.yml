@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.250.129.68
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1784905986003
+  login: 1784903912715
+money: '0'
+last-account-name: Larpman18
+lastlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -64.5
+  y: 0.016963393270700178
+  z: -291.5
+  yaw: 130.8257598876953
+  pitch: 36.57939147949219
+logoutlocation:
+  world: 39960297-fe49-49a4-8f46-64e181b70eae
+  world-name: world
+  x: -8.1693331833363
+  y: 63.0
+  z: 22.817946809375517
+  yaw: -78.00009155273438
+  pitch: 38.69996643066406
